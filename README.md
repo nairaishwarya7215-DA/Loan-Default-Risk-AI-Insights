@@ -24,7 +24,8 @@ A retail lender in India wants to know which customer groups have the highest pr
 
 Slicers: House ownership, Car ownership, State
 
-Dashboard screenshots: Attached in the [screenshots](screenshots) folder.
+Dashboard screenshots: Attached in the [screenshots](https://github.com/nairaishwarya7215-DA/Loan-Default-Risk-AI-Insights/tree/main/Loan%20Default/screenshots
+) folder.
 
 ## Tools & Tech Stack
 MySQL · Power BI (DAX, Power Query) · Python · Claude API (Anthropic) · GitHub
@@ -35,7 +36,7 @@ MySQL · Power BI (DAX, Power Query) · Python · Claude API (Anthropic) · GitH
 [Loan Prediction Based on Customer Behavior – Kaggle](https://www.kaggle.com/datasets/subhamjain/loan-prediction-based-on-customer-behavior)
 
 ## Business Requirements
-Full business requirements: [BRD](docs/BRD.pdf)
+Full business requirements: [BRD](https://github.com/nairaishwarya7215-DA/Loan-Default-Risk-AI-Insights/tree/main/Loan%20Default/docs/BRD.pdf)
 
 ---
 © 2026 Aishwarya Nair. Shared for portfolio viewing only; please do not reuse without permission.
